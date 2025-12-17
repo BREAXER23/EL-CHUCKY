@@ -1,0 +1,45 @@
+H1{
+    color: rgb(244, 23, 23);
+}
+H2{
+    color: rgb(157, 16, 16);
+}
+H3{
+    color: rgb(156, 39, 13);
+}
+H4{
+    color: rgb(156, 11, 11);
+}
+p{
+    color: rgb(2, 175, 255);
+}
+h7{
+    color: rgb(200, 125, 34);
+}
+body{
+    background-color: rgb(237, 72, 72);
+}
+.elmejorghostfacesegunlaaudiendcia{
+    color: rgb(128, 0, 255);
+}
+#elmasdiferente
+{
+    color: aquamarine;
+}
+li{
+    color: rgb(29, 222, 235);
+}
+#LAFAMILIADECHUCKY
+{
+    color: rgb(254, 149, 2);
+    font-size: 20px;
+    font-weight: 100;
+    font-style:oblique 7deg;
+    text-align: justify;
+    text-decoration: line-through;
+    text-decoration: overline;
+}
+form {
+    color: rgb(227, 237, 23);
+}
+body {background-image: url(IMAGENES/Chucky-celular-Fondos-de-pantalla.jpg);background-size: cover; background-repeat: no-repeat;background-position: center;}
